@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/screenshots/Banner.png" alt="ShadeShell Banner" width="800">
-</p>
-
 <h1 align="center">ShadeShell</h1>
 
 <p align="center">
@@ -9,9 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://shields.io" alt="Language">
-  <img src="https://shields.io" alt="Performance">
-  <img src="https://shields.io" alt="Purpose">
+  <img src="docs/screenshots/Banner.png" alt="ShadeShell Banner" width="800">
 </p>
 
 ---
@@ -40,6 +34,10 @@ Users can dynamically generate clean, ready-to-use C/C++ source code snippets (t
 ### 📊 3. Shannon's Entropy Calculation
 Upon completing any pipeline operation, ShadeShell automatically calculates and prints the exact **Shannon's Entropy** value of the resulting output, providing immediate mathematical feedback on data density.
 
+<p align="center">
+  <img src="docs/screenshots/Entropy.png" alt="Shannon's Entropy Calculation Screenshot" width="700">
+</p>
+
 ---
 
 ## 🔄 Operation Modes & CLI Logic
@@ -64,6 +62,20 @@ If you already have your payload and just need the source code snippet to decode
 ```cmd
 .\ShadeShell.exe --decrypt xor --decode baseN
 ```
+
+---
+
+## 🛠️ Build Instructions
+
+To build ShadeShell from source, follow these simple steps:
+
+1. Clone the repository to your local machine:
+   ```bash
+   git clone https://github.com/xec412/ShadeShell.git
+   ```
+2. Open the `ShadeShell.slnx` solution file using Visual Studio.
+3. Switch the build configuration from **Debug** to **Release** mode.
+4. Press **Build Solution** (or `Ctrl+Shift+B`) to compile the project.
 
 ---
 
