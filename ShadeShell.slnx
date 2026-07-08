@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ShadeShell.vcxproj" Id="95dbb595-2d4d-4ec5-9fdf-f5ea8b072762" />
+</Solution>
